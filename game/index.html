@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Emberfall Tactics</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #14100d; }
+  body { display: flex; flex-direction: column; align-items: center; font-family: Georgia, 'Times New Roman', serif; }
+  #wrap { margin-top: 10px; }
+  canvas { display: block; border: 3px solid #4a3826; border-radius: 6px; box-shadow: 0 8px 40px rgba(0,0,0,.7); }
+  #hint { color: #c9b48a; font-size: 14px; margin: 8px 0 14px; text-align: center; max-width: 1240px; }
+  #hint b { color: #f0d9a8; }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="cv" width="1240" height="920"></canvas></div>
+<div id="hint"><b>Emberfall Tactics</b> — click a blue unit to move, click a red tile to strike. Arrow keys / WASD move the cursor, Enter selects, Esc cancels, Tab cycles units, Space ends a unit's turn. Forest gives cover, high ground extends range, the fort hardens defense. Defeat Captain Vex and his warband.</div>
+<script type="module" src="src/game.js"></script>
+</body>
+</html>
